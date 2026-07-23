@@ -1,0 +1,90 @@
+{
+  "site": {
+    "title": "Your Company Name",
+    "description": "Your company description for meta tags",
+    "url": "https://yoursite.com",
+    "logo": "https://cdn.example.com/logo.png",
+    "faviconUrl": "https://yoursite.com/favicon.ico"
+  },
+  "branding": {
+    "primaryColor": "#0f172a",
+    "secondaryColor": "#1e293b",
+    "accentColor": "#f2ca2c",
+    "accentDark": "#d4a800",
+    "textColor": "#f8fafc",
+    "textMuted": "#94a3b8",
+    "cardBg": "#1e293b",
+    "borderColor": "#334155"
+  },
+  "nav": {
+    "links": [
+      { "text": "About", "href": "about.html" },
+      { "text": "Services", "href": "services.html" },
+      { "text": "Projects", "href": "projects.html" },
+      { "text": "Team", "href": "team.html" },
+      { "text": "Blog", "href": "blog.html" },
+      { "text": "Contact", "href": "contact.html", "cta": true }
+    ]
+  },
+  "hero": {
+    "badge": "🚀 New Features Available Now",
+    "headline": "Transform Your Business",
+    "subheadline": "Your tagline and company description goes here. Describe what makes your company unique and what value you provide to customers.",
+    "ctaPrimary": {
+      "text": "Get Started",
+      "url": "https://products.yoursite.com/"
+    },
+    "ctaSecondary": {
+      "text": "Learn More",
+      "url": "contact.html"
+    }
+  },
+  "partners": {
+    "title": "Trusted by Industry Leaders",
+    "logos": [
+      "https://cdn.example.com/partner1.png",
+      "https://cdn.example.com/partner2.png",
+      "https://cdn.example.com/partner3.png"
+    ]
+  },
+  "services": [
+    {
+      "icon": "🎯",
+      "title": "Service One",
+      "description": "Description of your first service offering.",
+      "link": "services.html"
+    },
+    {
+      "icon": "🚀",
+      "title": "Service Two",
+      "description": "Description of your second service offering.",
+      "link": "services.html"
+    },
+    {
+      "icon": "💡",
+      "title": "Service Three",
+      "description": "Description of your third service offering.",
+      "link": "services.html"
+    }
+  ],
+  "contact": {
+    "email": "info@yoursite.com",
+    "phone": "+1 (555) 123-4567",
+    "address": "Your Address City, State, Country",
+    "formspreeEndpoint": "YOUR_FORMSPREE_ID_HERE"
+  },
+  "social": {
+    "twitter": "https://twitter.com/yourhandle",
+    "linkedin": "https://linkedin.com/company/yourcompany",
+    "instagram": "https://instagram.com/yourhandle",
+    "youtube": "https://youtube.com/yourchannel"
+  },
+  "footer": {
+    "copyright": "2026 Your Company Name. All rights reserved.",
+    "footerLinks": [
+      { "text": "About", "href": "about.html" },
+      { "text": "Services", "href": "services.html" },
+      { "text": "Privacy", "href": "privacy-policy.html" }
+    ]
+  }
+}
