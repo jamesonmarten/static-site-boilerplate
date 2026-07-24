@@ -40,6 +40,9 @@ function replaceConfigVars(content, config) {
   
   // Footer
   result = result.replace(/{{COPYRIGHT}}/g, config.footer.copyright);
+
+  // Year
+  result = result.replace(/{{YEAR}}/g, String(new Date().getFullYear()));
   
   return result;
 }

@@ -4,6 +4,7 @@
   "description": "A fast, minimal, and customizable boilerplate for building modern business websites",
   "main": "index.html",
   "scripts": {
+    "create": "node create-site.js",
     "generate": "node generate-pages.js",
     "setup": "bash setup.sh"
   },
